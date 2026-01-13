@@ -35,9 +35,8 @@ env/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Data files (过大，不上传)
-*.jsonl
-data/
+# Data files
+# Note: data/*.jsonl is tracked by Git LFS
 repo_struct/
 logs/
 *.log
@@ -46,6 +45,12 @@ logs/
 */results/
 final_data/GRPO/
 final_data/*.jsonl
+
+# Other jsonl files (not in data/)
+element/**/*.jsonl
+file/**/*.jsonl
+line/**/*.jsonl
+irrelevant/**/*.jsonl
 
 # Temporary files
 *.tmp
