@@ -1,0 +1,22 @@
+# Core LLM inference
+vllm>=0.3.0
+transformers>=4.30.0
+
+# Code parsing and analysis
+tree-sitter>=0.20.0
+libcst>=0.4.0
+
+# Data processing and utilities
+pyyaml>=6.0
+tqdm>=4.65.0
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# API clients
+openai>=1.0.0
+
+# Optional: For GPU acceleration (if not using vllm's bundled version)
+# torch>=2.0.0
+# accelerate>=0.20.0
